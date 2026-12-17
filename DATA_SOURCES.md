@@ -28,7 +28,7 @@ Archived months that are no longer on the public page require an archived-data r
 - Credit requested by the publisher: the Ministry of Business, Innovation and Employment
 - Local path, which is not part of the public repository: `data/tenancy_data/Detailed-Quarterly-Tenancy-Q1-2020-Q3-2026.csv`
 
-The published comparison uses the detailed quarterly private-sector bond file. The publisher describes these as new bonds lodged with Tenancy Services, listed by tenancy start date. The current publisher page identifies the geography as SA2-2019, applies fixed random rounding to base 3, and suppresses selections with fewer than five bonds. Rents are amounts supplied when the bond is lodged. They are not advertised asking rents.
+The published comparison uses the detailed quarterly private-sector bond file. The publisher describes these as new bonds lodged with Tenancy Services, listed by tenancy start date. The current publisher page identifies the geography as SA2-2019, applies fixed random rounding to base 3, and suppresses selections with fewer than five bonds. Those suppression and rounding statements describe the current page. They were not re-derived from the historical extract behind the saved tables, and this analysis does not add a threshold of its own. A published House rent is used as published. A missing rent stays missing. Rents on the publisher page are amounts supplied when the bond is lodged. They are not advertised asking rents.
 
 The file on that page is updated over time and may no longer match the extract used for the saved Step 7 tables. Step 7 stops if a small set of published House figures in the extract changes. Treat `output/csv/Step7_primary_sa2_quarter.csv` as the published result.
 

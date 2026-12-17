@@ -1,6 +1,6 @@
 # Coding practices
 
-The pipeline separates source data, scripts, and generated files.
+The pipeline separates source data, scripts, and generated files. Reading the published results, rerunning Step 7, and rerunning the full pipeline are separate tasks, described in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
 - Paths are relative to the repository root and are declared near the top of each script.
 - Scripts have a short description and are numbered in execution order.

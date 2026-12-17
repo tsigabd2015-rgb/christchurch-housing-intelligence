@@ -170,7 +170,7 @@ No pricing, investment, or regulatory action follows from these medians alone. T
 - December, January, and February have no prices. September 2026 is not in the files. Tenancy data stop at the April 2026 quarter start.
 - Many eligible areas have fewer than ten priced entire homes. The five-listing floor removes thinner samples and still leaves volatile ranks.
 - House medians and Airbnb listings are not the same dwellings.
-- The project README mentions suppression below five bonds and, elsewhere, below six. This comparison does not apply a threshold. It also follows SA2 2018, while the publisher describes the current bond release as SA2-2019, with suppression below five bonds (Ministry of Business, Innovation and Employment, 2026).
+- The comparison does not apply a suppression threshold. It follows SA2 2018. The publisher describes the current bond release as SA2-2019, with suppression below five bonds (Ministry of Business, Innovation and Employment, 2026). That page describes the current release. It is not an extra rule applied to these tables.
 - Section 4 places the comparison in published research. That context does not turn the Christchurch gaps into a causal or profit result.
 
 ## 12. Conclusion

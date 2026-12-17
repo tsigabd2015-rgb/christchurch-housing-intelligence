@@ -1,6 +1,6 @@
 # Design principles
 
-This document describes the implemented pipeline. The approved comparison is Step 7. Steps 5 and 6 preserve an earlier join. They are not the source of the published results.
+This document describes the implemented pipeline. The approved comparison is Step 7. Steps 5 and 6 preserve an earlier join. They are not the source of the published results. How to read or rerun the work is in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
 ## 1. Question the pipeline answers
 
