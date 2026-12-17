@@ -1,0 +1,44 @@
+metric,value
+comparison_sa2_quarters_before_eligibility,492
+eligible_sa2_quarters,250
+excluded_insufficient_airbnb_sample,195
+excluded_missing_house_rent,101
+excluded_both_sample_and_house_rent,54
+airbnb_only_2026q3_sa2_quarters,161
+house_quarters_without_entire_home,9
+listing_rows_outside_christchurch_or_363800,23
+eligible_2025Q4,74
+eligible_2026Q1,87
+eligible_2026Q2,89
+city_Entire home/apt_2025Q4_priced_listings,2368
+city_Entire home/apt_2025Q4_median_nightly,174.50
+city_Entire home/apt_2026Q1_priced_listings,2424
+city_Entire home/apt_2026Q1_median_nightly,260.00
+city_Entire home/apt_2026Q2_priced_listings,2682
+city_Entire home/apt_2026Q2_median_nightly,236.00
+city_Entire home/apt_2026Q3_priced_listings,2594
+city_Entire home/apt_2026Q3_median_nightly,249.00
+city_Hotel room_2025Q4_priced_listings,30
+city_Hotel room_2025Q4_median_nightly,255.50
+city_Hotel room_2026Q1_priced_listings,28
+city_Hotel room_2026Q1_median_nightly,299.00
+city_Hotel room_2026Q2_priced_listings,23
+city_Hotel room_2026Q2_median_nightly,220.00
+city_Hotel room_2026Q3_priced_listings,23
+city_Hotel room_2026Q3_median_nightly,249.00
+city_Private room_2025Q4_priced_listings,613
+city_Private room_2025Q4_median_nightly,83.00
+city_Private room_2026Q1_priced_listings,601
+city_Private room_2026Q1_median_nightly,115.00
+city_Private room_2026Q2_priced_listings,699
+city_Private room_2026Q2_median_nightly,109.00
+city_Private room_2026Q3_priced_listings,673
+city_Private room_2026Q3_median_nightly,110.50
+city_Shared room_2025Q4_priced_listings,4
+city_Shared room_2025Q4_median_nightly,50.00
+city_Shared room_2026Q1_priced_listings,4
+city_Shared room_2026Q1_median_nightly,57.50
+city_Shared room_2026Q2_priced_listings,4
+city_Shared room_2026Q2_median_nightly,57.50
+city_Shared room_2026Q3_priced_listings,4
+city_Shared room_2026Q3_median_nightly,57.50

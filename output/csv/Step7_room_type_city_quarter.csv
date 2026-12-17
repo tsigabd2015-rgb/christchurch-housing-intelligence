@@ -1,0 +1,17 @@
+room_type,year_quarter,observed_listings,priced_listings,median_nightly_asking_price,months_with_a_price
+Entire home/apt,2025Q4,2597,2368,174.5,"October 2025, November 2025"
+Entire home/apt,2026Q1,2687,2424,260.0,March 2026
+Entire home/apt,2026Q2,2865,2682,236.0,"April 2026, May 2026, June 2026"
+Entire home/apt,2026Q3,2825,2594,249.0,"July 2026, August 2026"
+Hotel room,2025Q4,31,30,255.5,"October 2025, November 2025"
+Hotel room,2026Q1,29,28,299.0,March 2026
+Hotel room,2026Q2,27,23,220.0,"April 2026, May 2026, June 2026"
+Hotel room,2026Q3,25,23,249.0,"July 2026, August 2026"
+Private room,2025Q4,690,613,83.0,"October 2025, November 2025"
+Private room,2026Q1,676,601,115.0,March 2026
+Private room,2026Q2,746,699,109.0,"April 2026, May 2026, June 2026"
+Private room,2026Q3,729,673,110.5,"July 2026, August 2026"
+Shared room,2025Q4,4,4,50.0,"October 2025, November 2025"
+Shared room,2026Q1,4,4,57.5,March 2026
+Shared room,2026Q2,4,4,57.5,"April 2026, May 2026, June 2026"
+Shared room,2026Q3,4,4,57.5,"July 2026, August 2026"
